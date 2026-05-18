@@ -1,3 +1,4 @@
 .env
 dist
 .vite
+.DS_Store
